@@ -1,1 +1,5 @@
-Welcome to the Algorithm wiki!
+# Algorithm Wiki
+
+
+- Java
+- SQL 
