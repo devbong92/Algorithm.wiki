@@ -1,6 +1,6 @@
 
 # Tips
 
-# 함수
+# Methods
 
 # ...
